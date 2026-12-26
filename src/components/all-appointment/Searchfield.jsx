@@ -26,7 +26,7 @@ const Searchfield = () => {
                     <input
                         {...register("search")}
                         type="text"
-                        placeholder="Search books by name"
+                        placeholder="Search doctors by name..."
                         className="w-full bg-transparent text-stone-700 placeholder-stone-400 focus:outline-none text-sm md:text-base"
                     />
 
