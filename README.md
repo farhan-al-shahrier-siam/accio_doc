@@ -61,7 +61,7 @@ The following ER diagram illustrates the database entities and their relationshi
 
 <p align="center">
   <img
-    src="./public/ER_Diagram.png"
+    src="./ER_Diagram/AccioDoc_ER_Diagram.png"
     alt="AccioDoc Entity Relationship Diagram"
     width="850"
   />
