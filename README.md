@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+# AccioDoc – Doctor Appointment Booking System
 
-First, run the development server:
+AccioDoc is a web-based doctor appointment booking platform. Users can explore doctors, view their details, book appointments, and manage their bookings.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Live Website
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[Visit AccioDoc](https://accio-doc.vercel.app/)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## GitHub Repositories
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend:** [AccioDoc Frontend](https://github.com/farhan-al-shahrier-siam/accio_doc)
+- **Backend:** [AccioDoc Backend](https://github.com/farhan-al-shahrier-siam/accio_doc_server)
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- User registration and login with email/password or Google.
+- Browse doctors and view their details.
+- Search doctors by name.
+- View doctor ratings, specialties, experience, and consultation fees.
+- Book doctor appointments.
+- View, update, and delete appointments from the dashboard.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Website Navigation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Page | Description |
+|---|---|
+| Home | Homepage and featured doctors |
+| All Appointment | Browse available doctors |
+| Dashboard | Manage appointments |
+| Login | Sign in to your account |
+| Register | Create a new account |
 
-## Deploy on Vercel
+## How to Book an Appointment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Visit the website.
+2. Open the All Appointment page.
+3. Select a doctor and view their details.
+4. Click Book Appointment.
+5. Enter your information and select a date and time.
+6. Confirm your booking.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Technology Stack
+
+**Frontend**
+- Next.js
+- React
+- Tailwind CSS
+- HeroUI
+- Better Auth
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- JOSE
+
+## Database Design
+
+The following ER diagram illustrates the database entities and their relationships in AccioDoc.
+
+<p align="center">
+  <img
+    src="./public/ER_Diagram.png"
+    alt="AccioDoc Entity Relationship Diagram"
+    width="850"
+  />
+</p>
+
+## Database Collections
+
+- **Users:** Stores user authentication information.
+- **Doctors:** Stores doctor profiles and information.
+- **Appointments:** Stores patient and appointment details.
+
+## Application Flow
+
+1. The frontend requests doctor information from the backend.
+2. The backend retrieves information from MongoDB.
+3. Users log in and book appointments.
+4. Appointment information is saved in MongoDB.
+5. Users can manage their appointments through the dashboard.
+
+---
+
+**Developed as a Doctor Appointment Booking System project.**
